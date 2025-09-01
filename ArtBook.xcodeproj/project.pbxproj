@@ -14,6 +14,7 @@
 		335C60B82949E4FA0032BF71 /* ArtBook.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 335C60B62949E4FA0032BF71 /* ArtBook.xcdatamodeld */; };
 		335C60BA2949E4FB0032BF71 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 335C60B92949E4FB0032BF71 /* Assets.xcassets */; };
 		335C60BD2949E4FB0032BF71 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 335C60BB2949E4FB0032BF71 /* LaunchScreen.storyboard */; };
+		335C60C5294A05E10032BF71 /* DetailsVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 335C60C4294A05E10032BF71 /* DetailsVC.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -26,6 +27,7 @@
 		335C60B92949E4FB0032BF71 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		335C60BC2949E4FB0032BF71 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		335C60BE2949E4FB0032BF71 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		335C60C4294A05E10032BF71 /* DetailsVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailsVC.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -61,6 +63,7 @@
 				335C60AD2949E4FA0032BF71 /* AppDelegate.swift */,
 				335C60AF2949E4FA0032BF71 /* SceneDelegate.swift */,
 				335C60B12949E4FA0032BF71 /* ViewController.swift */,
+				335C60C4294A05E10032BF71 /* DetailsVC.swift */,
 				335C60B32949E4FA0032BF71 /* Main.storyboard */,
 				335C60B92949E4FB0032BF71 /* Assets.xcassets */,
 				335C60BB2949E4FB0032BF71 /* LaunchScreen.storyboard */,
@@ -145,6 +148,7 @@
 				335C60AE2949E4FA0032BF71 /* AppDelegate.swift in Sources */,
 				335C60B82949E4FA0032BF71 /* ArtBook.xcdatamodeld in Sources */,
 				335C60B02949E4FA0032BF71 /* SceneDelegate.swift in Sources */,
+				335C60C5294A05E10032BF71 /* DetailsVC.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
